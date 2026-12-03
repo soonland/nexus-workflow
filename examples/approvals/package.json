@@ -17,7 +17,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "nexus-workflow-core": "workspace:*",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
