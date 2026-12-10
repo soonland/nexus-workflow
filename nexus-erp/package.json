@@ -37,7 +37,7 @@
     "dinero.js": "^2.0.2",
     "file-type": "^22.3.0",
     "ioredis": "^6.1.0",
-    "next": "^16.4.6",
+    "next": "^16.5.0",
     "next-auth": "^5.0.0-beta.32",
     "next-intl": "^4.16.0",
     "react": "^19.3.1",
