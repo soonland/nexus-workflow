@@ -22,7 +22,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.13",
     "hono": "^4.13.23",
-    "ioredis": "^6.1.1",
+    "ioredis": "^6.2.0",
     "nexus-workflow-core": "workspace:*",
     "postgres": "^4.2.0",
     "zod": "^4.6.7"
