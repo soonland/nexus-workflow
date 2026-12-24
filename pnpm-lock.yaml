@@ -174,10 +174,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.13
-        version: 2.1.13(hono@4.13.23)
+        version: 2.1.13(hono@5.0.4)
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -365,10 +365,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.13
-        version: 2.1.13(hono@4.13.23)
+        version: 2.1.13(hono@5.0.4)
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^5.0.4
+        version: 5.0.4
       ioredis:
         specifier: ^6.2.0
         version: 6.2.0
@@ -3383,9 +3383,9 @@ packages:
   hoist-non-react-statics@3.3.2:
     resolution: {integrity: sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.4:
+    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
+    engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
     resolution: {integrity: sha512-MvG/clsADq1GPM2KGo2nyfaWVyn9naPiXrqIe4jYjXNZQt238kWyOGrsyc/DmRAQ+Re6yeo6yX/yoNCG5KAEVg==}
@@ -5334,9 +5334,9 @@ snapshots:
     dependencies:
       '@formatjs/fast-memoize': 3.1.8
 
-  '@hono/node-server@2.1.13(hono@4.13.23)':
+  '@hono/node-server@2.1.13(hono@5.0.4)':
     dependencies:
-      hono: 4.13.23
+      hono: 5.0.4
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -7879,7 +7879,7 @@ snapshots:
     dependencies:
       react-is: 16.13.1
 
-  hono@4.13.23: {}
+  hono@5.0.4: {}
 
   hookified@1.15.1: {}
 
