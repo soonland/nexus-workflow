@@ -376,8 +376,8 @@ importers:
         specifier: workspace:*
         version: link:../nexus-workflow-core
       postgres:
-        specifier: ^4.3.0
-        version: 4.3.0
+        specifier: ^4.4.0
+        version: 4.4.0
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -4140,8 +4140,8 @@ packages:
     resolution: {integrity: sha512-Jtc2612XINuBjIl/QTWsV5UvE8UHuNblcO3vVADSrKsrc6RqGX6lOW1cEo3CM2v0XG4Nat8nI+YM7/f26VxXLw==}
     engines: {node: '>=12'}
 
-  postgres@4.3.0:
-    resolution: {integrity: sha512-szNqTXEd4J7oYteLv420B2uDz1dVciUuS15aLjiJUdLma3vRpgxXJgX6cbYiAK8BfLmSwhhdnqe8xgC5Dsuy2w==}
+  postgres@4.4.0:
+    resolution: {integrity: sha512-OR7jbRWqjJO0XIKDPkNF7la2bG0ANYGYsrdOsU/CuaPmU+ACp8KsUrlrRlXA6BghcImnLswCI3NZABcdguKs6w==}
     engines: {node: '>=18'}
 
   preact-render-to-string@6.5.11:
@@ -8639,7 +8639,7 @@ snapshots:
 
   postgres@3.4.7: {}
 
-  postgres@4.3.0: {}
+  postgres@4.4.0: {}
 
   preact-render-to-string@6.5.11(preact@10.24.3):
     dependencies:
